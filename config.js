@@ -101,7 +101,7 @@ window.CONFIG = {
     // IMPORTANTE iPhone: o formato do arquivo deve corresponder à extensão.
     // Padrão recomendado: AAC-LC em contêiner M4A. MP3 real também funciona.
     // NUNCA renomear um M4A para .mp3 nem o contrário sem verificar o formato.
-    musica: "assets/musica.MP3", // use MP3 verdadeiro, nunca M4A renomeado
+    musica: "assets/musica.mp3", // use MP3 verdadeiro, nunca M4A renomeado
     video: "assets/video.mp4",
     previewWhatsApp: "assets/preview-whatsapp.jpg" // arquivo para compartilhar como imagem
   },
