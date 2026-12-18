@@ -77,8 +77,8 @@ window.CONFIG = {
   // INFO é SEMPRE ATIVO por padrão e não precisa estar aqui.
   funcionalidades: {
     carta: true,
-    video: false,       // requer assets/video.mp4
-    musica: false,      // requer assets/musica.m4a ou MP3 real (ver INSTRUCOES-DE-USO.md)
+    video: true,       // requer assets/video.mp4
+    musica: true,      // requer assets/musica.m4a ou MP3 real (ver INSTRUCOES-DE-USO.md)
     confirmar: true,
     localizacao: true,
     manual: true,
